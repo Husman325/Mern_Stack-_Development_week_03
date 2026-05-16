@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Weather Dashboard</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="top-icons">
+
+                <div class="icon active">
+                    <i class="fa-solid fa-border-all"></i>
+                </div>
+
+                <div class="icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="icon">
+                    <i class="fa-solid fa-cloud"></i>
+                </div>
+
+                <div class="icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="icon">
+                    <i class="fa-solid fa-gear"></i>
+                </div>
+
+            </div>
+
+            <div class="bottom-icon">
+
+                <div class="icon">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <div class="topbar">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input type="text" id="cityInput" placeholder="Search City">
+
+                </div>
+
+                <button id="searchBtn" class="search-btn">
+                    Search
+                </button>
+
+                <div class="profile">
+
+                    <img src="https://i.pravatar.cc/40" alt="">
+
+                    <span>Weather User</span>
+
+                </div>
+
+            </div>
+
+            <!-- CONTENT GRID -->
+
+            <div class="content-grid">
+
+                <!-- LEFT SECTION -->
+
+                <div class="left-section">
+
+                    <!-- WEATHER CARD -->
+
+                    <div class="weather-card">
+
+                        <div class="weather-top">
+
+                            <span class="city-tag" id="cityName">
+                                Lahore
+                            </span>
+
+                            <div class="temp-toggle">
+
+                                <span class="active-temp">C</span>
+
+                                <span>F</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="weather-main">
+
+                            <div class="temp-area">
+
+                                <h2>Weather</h2>
+
+                                <p>Now</p>
+
+                                <h1 id="temperature">
+                                    24°C
+                                </h1>
+
+                                <span id="feelsLike">
+                                    Feels like 25°
+                                </span>
+
+                            </div>
+
+                            <div class="weather-image">
+
+                                <img id="weatherIcon"
+                                    src="https://openweathermap.org/img/wn/02d@4x.png">
+
+                            </div>
+
+                        </div>
+
+                        <div class="weather-bottom">
+
+                            <span id="highTemp">
+                                High: 27°
+                            </span>
+
+                            <span id="lowTemp">
+                                Low: 18°
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FORECAST -->
+
+                    <div class="forecast-card">
+
+                        <div class="forecast-left">
+
+                            <h2>Today / Week</h2>
+
+                            <div class="forecast-list">
+
+                                <div class="forecast-item">
+                                    <span>1 PM</span>
+                                    <img src="https://openweathermap.org/img/wn/02d.png">
+                                    <h3>20°</h3>
+                                </div>
+
+                                <div class="forecast-item">
+                                    <span>2 PM</span>
+                                    <img src="https://openweathermap.org/img/wn/10d.png">
+                                    <h3>22°</h3>
+                                </div>
+
+                                <div class="forecast-item">
+                                    <span>3 PM</span>
+                                    <img src="https://openweathermap.org/img/wn/01d.png">
+                                    <h3>25°</h3>
+                                </div>
+
+                                <div class="forecast-item">
+                                    <span>Now</span>
+                                    <img src="https://openweathermap.org/img/wn/04d.png">
+                                    <h3>20°</h3>
+                                </div>
+
+                            </div>
+
+                            <div class="storm-box">
+
+                                <div>
+                                    <span>Tomorrow</span>
+                                    <p>Thunder Storm</p>
+                                </div>
+
+                                <h1>15°C</h1>
+
+                            </div>
+
+                        </div>
+
+                        <div class="sun-card">
+
+                            <div>
+                                <span>Sunrise</span>
+                                <h2>6:05 AM</h2>
+                            </div>
+
+                            <div>
+                                <span>Sunset</span>
+                                <h2>7:25 PM</h2>
+                            </div>
+
+                            <div>
+                                <span>Day Length</span>
+                                <h2>13 hr 2 min</h2>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SECTION -->
+
+                <div class="right-section">
+
+                    <!-- HIGHLIGHT -->
+
+                    <div class="highlight-card">
+
+                        <h2>Today's Highlight</h2>
+
+                        <div class="highlight-grid">
+
+                            <div class="small-card">
+
+                                <span>Humidity</span>
+
+                                <h1 id="humidity">
+                                    45%
+                                </h1>
+
+                            </div>
+
+                            <div class="small-card">
+
+                                <span>Wind Status</span>
+
+                                <h1 id="wind">
+                                    3 km/h
+                                </h1>
+
+                            </div>
+
+                            <div class="small-card">
+
+                                <span>Pressure</span>
+
+                                <h1 id="pressure">
+                                    1012
+                                </h1>
+
+                            </div>
+
+                            <div class="small-card">
+
+                                <span>Condition</span>
+
+                                <h1 id="condition">
+                                    Clouds
+                                </h1>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- OTHER CITIES -->
+
+                    <div class="other-cities">
+
+                        <div class="cities-header">
+
+                            <h2>Other Cities</h2>
+
+                            <button>Show All</button>
+
+                        </div>
+
+                        <div class="cities-grid">
+
+                            <div class="city-card">
+
+                                <h1>20°C</h1>
+
+                                <p>Karachi</p>
+
+                                <span>Sunny Day</span>
+
+                            </div>
+
+                            <div class="city-card">
+
+                                <h1>27°C</h1>
+
+                                <p>Islamabad</p>
+
+                                <span>Cloudy Day</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
